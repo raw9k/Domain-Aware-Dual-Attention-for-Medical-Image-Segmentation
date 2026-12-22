@@ -1,0 +1,43 @@
+{
+  "task": "prostate",
+  "target_domain": "BIDMC",
+  "device": "cuda",
+  "amp": true,
+  "batch_size": 4,
+  "lr": 0.001,
+  "seed": 42,
+  "train_samples": 1606,
+  "val_samples": 45,
+  "best_epoch_score": 0.756282099725996,
+  "selection_metric": "case_dice",
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.054301,
+      "epoch_time_sec": 191.246,
+      "peak_vram_mb": 1370.24,
+      "num_slices": 45,
+      "num_cases": 2,
+      "slice_dice": 0.586926,
+      "slice_asd": 63.075219,
+      "case_dice": 0.640112,
+      "case_asd": 62.328726,
+      "empty_preds": 4,
+      "val_loss": 0.082757
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.022911,
+      "epoch_time_sec": 106.577,
+      "peak_vram_mb": 1370.24,
+      "num_slices": 45,
+      "num_cases": 2,
+      "slice_dice": 0.671627,
+      "slice_asd": 48.717348,
+      "case_dice": 0.756282,
+      "case_asd": 57.644028,
+      "empty_preds": 3,
+      "val_loss": 0.055398
+    }
+  ]
+}

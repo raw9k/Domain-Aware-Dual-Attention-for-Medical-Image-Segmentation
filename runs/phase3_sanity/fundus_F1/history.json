@@ -1,0 +1,47 @@
+{
+  "task": "fundus",
+  "target_domain": "F1",
+  "device": "cuda",
+  "amp": true,
+  "batch_size": 8,
+  "lr": 0.001,
+  "seed": 42,
+  "train_samples": 739,
+  "val_samples": 220,
+  "best_epoch_score": 0.8494203658819839,
+  "selection_metric": "mean_dice",
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.10801,
+      "epoch_time_sec": 92.301,
+      "peak_vram_mb": 1267.39,
+      "num_samples": 220,
+      "oc_dice": 0.784819,
+      "od_dice": 0.914022,
+      "mean_dice": 0.84942,
+      "oc_asd": 7.501866,
+      "od_asd": 3.511024,
+      "mean_asd": 5.506445,
+      "oc_empty_preds": 2,
+      "od_empty_preds": 0,
+      "val_loss": 0.038071
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.030707,
+      "epoch_time_sec": 30.45,
+      "peak_vram_mb": 1266.52,
+      "num_samples": 220,
+      "oc_dice": 0.774576,
+      "od_dice": 0.919745,
+      "mean_dice": 0.84716,
+      "oc_asd": 10.766565,
+      "od_asd": 3.248497,
+      "mean_asd": 7.007531,
+      "oc_empty_preds": 4,
+      "od_empty_preds": 0,
+      "val_loss": 0.030538
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+Data/
+presentation/
+manifests/
+thesis
+thesis_revised
+System.out.println("Hello World")
+
+# Keep large generated model checkpoints out of GitHub
+runs/**/*.pt
+runs/**/*.pth
+runs/**/*.ckpt
+# Python generated files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
