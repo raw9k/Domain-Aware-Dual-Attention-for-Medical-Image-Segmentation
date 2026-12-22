@@ -14,3 +14,10 @@ __pycache__/
 *.py[cod]
 .pytest_cache/
 .ipynb_checkpoints/
+# Local processed data
+/data/
+
+# Model checkpoints saved outside run folders
+*.pt
+*.pth
+*.ckpt
